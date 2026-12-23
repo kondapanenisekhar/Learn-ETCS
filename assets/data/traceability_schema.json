@@ -1,0 +1,7 @@
+{
+  "description": "Required fields for each verified SUBSET-026 requirement record. This is a schema example, not a normative requirement.",
+  "fields": ["baseline", "subset", "version", "requirement_id", "clause", "title", "summary", "source_url", "review_evidence", "verification_status", "cross_baseline_id", "comparison_status"],
+  "allowed_baselines": ["Baseline 3 R2", "Baseline 4 R1"],
+  "allowed_verification_status": ["verified"],
+  "comparison_status_examples": ["unchanged", "modified", "added", "removed", "not_assessed"]
+}
